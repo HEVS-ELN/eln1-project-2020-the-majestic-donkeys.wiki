@@ -1,7 +1,9 @@
-# Welcome to the eln1-project-2020-the-majestic-donkeys wiki!
+# Welcome to our ELN Project
 
-# HELLO GUYS
-WELCOME TO OUR WIKI
-THIS IS A PLEASURE TO WELCOME YOU HERE !
+## Team presentation
+We are the majestic donkeys. The 2 group members are Aurélien Héritier (mardaisado) and Maxime Biollaz (HiMeteor).
 
-HOPE YOU WILL GIVE TO US A GOOD MARK !
+## Goals
+The goal of this project is to experiment a humidity measurement in a flower pot.
+
+## Planning
