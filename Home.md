@@ -7,3 +7,4 @@ We are the majestic donkeys. The 2 group members are Aurélien Héritier (mardai
 The goal of this project is to experiment a humidity measurement in a flower pot.
 
 ## Planning
+![](https://user-images.githubusercontent.com/50163923/77539333-7af6b500-6ea1-11ea-8157-7a33b84daf91.PNG)
