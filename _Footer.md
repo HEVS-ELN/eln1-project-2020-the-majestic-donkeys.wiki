@@ -1,1 +1,1 @@
-Bienvenue à tous ceux qui parlent français aussi
+ceci est un footer
