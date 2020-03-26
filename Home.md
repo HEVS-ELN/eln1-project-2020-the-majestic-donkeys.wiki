@@ -10,7 +10,7 @@ The goal of this project is to experiment a humidity measurement in a flower pot
 ![](https://user-images.githubusercontent.com/50163923/77539333-7af6b500-6ea1-11ea-8157-7a33b84daf91.PNG)
 
 ## Avancement
-* [modèle de la sonde](Modèle-de-la-sonde)
+* [Modèle de la sonde](Modèle-de-la-sonde)
 
 ## Tips
 * [Markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
