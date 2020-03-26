@@ -8,8 +8,7 @@ Le modèle de cette sonde est représentée par le schèma ci-dessous
 
 Nous pouvons donc trouver la fonction de transfert de ce montage :
 
-[comment]: <> (\frac{R_{pr}}{R_{pr}R_1sC+R_1+R_{pr}))
-![](http://chart.apis.google.com/chart?cht=tx&chl=%5Cfrac%7BR_%7Bpr%7D%7D%7BR_%7Bpr%7DR_1sC%2BR_1%2BR_%7Bpr%7D))
-
-![](http://chart.apis.google.com/chart?cht=tx&chl=j\omega%20C)
-[comment]: <> (URL-encoder : https://developers.google.com/chart/interactive/docs/querylanguage#plainText)
+<!-- \frac{R_{pr}}{R_{pr}R_1Cs+R_1+R_{pr} -->
+<p align="left">
+<img hspace="20" src="http://chart.apis.google.com/chart?cht=tx&chs=50&chl=%5Cfrac%7BV_2%7D%7BV_1%7D%3D%5Cfrac%7BR_%7Bpr%7D%7D%7BR_%7Bpr%7DR_1Cs%2BR_1%2BR_%7Bpr%7D">
+</p>
