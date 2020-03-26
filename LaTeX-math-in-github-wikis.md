@@ -65,6 +65,11 @@ You can use align parameter :
   <img src="http://chart.apis.google.com/chart?cht=tx&chl=E%3Dmc%5E2">
 </p>
 
-
+### Add margin
+to add margin you have to use the hspace hmtl attribute of the image tag.
+```
+<img hspace="20" src="http://chart.apis.google.com/chart?cht=tx&chl=E%3Dmc%5E2">
+```
+<img hspace="20" src="http://chart.apis.google.com/chart?cht=tx&chl=E%3Dmc%5E2">
 
 
