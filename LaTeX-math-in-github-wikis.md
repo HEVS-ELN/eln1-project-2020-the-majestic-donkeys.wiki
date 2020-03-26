@@ -9,6 +9,9 @@ E=mc^2 => E%3Dmc%5E2
 ```
 Finally use the google chart api
 ```
+![](http://chart.apis.google.com/chart?cht=tx&chl=[URL-encoded LaTeX])
+```
+```
 ![](http://chart.apis.google.com/chart?cht=tx&chl=E%3Dmc%5E2)
 ```
 this equals to :
@@ -31,12 +34,15 @@ To resizing an image you must use the [google chart api](https://developers.goog
 | ------------- |:-------------:| :-----:|
 | chs=[width]x[height]      | Optional | Image size, in pixels. If you don't specify this, the size will be calculated automatically. If you specify a single value, it will be the height, and the width will be calculated for you. |
 
-like this :
+#### 20px
+add &chs=20
 ```
 <img src="http://chart.apis.google.com/chart?cht=tx&chs=20&chl=E%3Dmc%5E2">
 ```
 <img src="http://chart.apis.google.com/chart?cht=tx&chs=20&chl=E%3Dmc%5E2">
 
+#### 40px
+add &chs=40
 ```
 <img src="http://chart.apis.google.com/chart?cht=tx&chs=40&chl=E%3Dmc%5E2">
 ```
