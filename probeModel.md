@@ -1,1 +1,0 @@
-# Modèle de la sonde
