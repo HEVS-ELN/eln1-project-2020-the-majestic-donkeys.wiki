@@ -44,6 +44,7 @@ like this :
 
 ### Align
 To align an image you must use the p html tag. ([all paragraph properties](https://www.w3schools.com/tags/tag_p.asp))
+
 You can use align parameter :
 * left
 * right
