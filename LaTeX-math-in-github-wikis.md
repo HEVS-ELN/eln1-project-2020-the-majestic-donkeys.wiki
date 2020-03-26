@@ -29,7 +29,7 @@ To resizing an image you must use the [google chart api](https://developers.goog
 
 | URL Parameter | Required or Optional | Description |
 | ------------- |:-------------:| :-----:|
-| chs=<width>x<height>      | Optional | Image size, in pixels. If you don't specify this, the size will be calculated automatically. If you specify a single value, it will be the height, and the width will be calculated for you. |
+| chs=[width]x[height]      | Optional | Image size, in pixels. If you don't specify this, the size will be calculated automatically. If you specify a single value, it will be the height, and the width will be calculated for you. |
 
 like this :
 ```
