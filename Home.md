@@ -11,3 +11,7 @@ The goal of this project is to experiment a humidity measurement in a flower pot
 
 ## Avancement
 * [modèle de la sonde](Modèle de la sonde)
+
+## Tips
+* [Markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
+* [Add an LaTeX formula in Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
