@@ -24,3 +24,13 @@ Grâce à la valeur de A et de ![](http://chart.apis.google.com/chart?cht=tx&chl
 <p align="left">
 <img hspace="20" src="http://chart.apis.google.com/chart?cht=tx&chs=50&chl=C_%7Bpr%7D%3D%5Cfrac%7B-%5Ctan(%5Cvarphi)*(R_1%2BR_%7Bpr%7D)%7D%7BR_1*R_%7Bpr%7D*2%5Cpi%20f%7D">
 </p>
+
+## Plot Rpr and Cpr
+
+## Rscope and Cscope adjustment
+
+## LTSpice simulation
+
+## Measure Result
+
+
