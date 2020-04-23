@@ -54,13 +54,13 @@ We put these calculs in the previous Matlab file and made graphs to compare the 
 <strong>Rpr</strong>
 </p>
 
-![RprAndRprtot](https://user-images.githubusercontent.com/56650282/80106315-fec3c000-8579-11ea-9a36-4c058fda2032.png)
+![RprAndRprtot](https://user-images.githubusercontent.com/56650282/80106881-b658d200-857a-11ea-95dc-1605fd034289.png)
 
 <p align="center">
 <strong>Cpr</strong>
 </p>
 
-![CprAndCprtot](https://user-images.githubusercontent.com/56650282/80106323-fff4ed00-8579-11ea-9af8-8d5aec906c4a.png)
+![CprAndCprtot](https://user-images.githubusercontent.com/56650282/80106895-ba84ef80-857a-11ea-81c7-f11156cbb21e.png)
 
 ## LTSpice simulation
 
