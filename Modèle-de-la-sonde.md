@@ -44,6 +44,9 @@ We got these curves:
 We can see that the green Cpr curve is noisy above 10kHz. Then we'll use a smaller frequency:
 
 ## Rscope and Cscope adjustment
+For this part we need to add Rscope and Cscope in the diagramm
+![SchemaWithScope](https://user-images.githubusercontent.com/56650282/80102387-f0be7100-8572-11ea-92ad-f408ea2725c1.PNG)
+
 
 ## LTSpice simulation
 
