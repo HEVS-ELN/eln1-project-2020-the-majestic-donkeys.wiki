@@ -47,6 +47,20 @@ We can see that the green Cpr curve is noisy above 10kHz. Then we'll use a small
 For this part we need to add Rscope and Cscope in the diagramm
 ![SchemaWithScope](https://user-images.githubusercontent.com/56650282/80102387-f0be7100-8572-11ea-92ad-f408ea2725c1.PNG)
 
+Now we can use the formula for parallel inpedances to find the real values of Rpr and Cpr.
+We put these calculs in the previous Matlab file and made graphs to compare the values.
+
+<p align="center">
+<strong>Rpr</strong>
+</p>
+
+![RprAndRprtot](https://user-images.githubusercontent.com/56650282/80106315-fec3c000-8579-11ea-9a36-4c058fda2032.png)
+
+<p align="center">
+<strong>Cpr</strong>
+</p>
+
+![CprAndCprtot](https://user-images.githubusercontent.com/56650282/80106323-fff4ed00-8579-11ea-9af8-8d5aec906c4a.png)
 
 ## LTSpice simulation
 
