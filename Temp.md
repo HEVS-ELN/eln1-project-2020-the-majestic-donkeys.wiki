@@ -4,7 +4,7 @@ We have plot the values of Rpr and Cpr in a [Matlab file](https://github.com/HEV
 We got these curves:
 
 <p align="center">
-### Rpr
+<strong>Rpr</strong>
 </p>
 
 ![loglogRpr](https://user-images.githubusercontent.com/56650282/80092002-51917d80-8562-11ea-920a-3e08b7e24b46.png)
