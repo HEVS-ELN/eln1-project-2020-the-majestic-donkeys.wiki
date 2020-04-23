@@ -7,7 +7,6 @@ We got these curves:
 Rpr
 </p>
 
+### RPR
 ![loglogCpr](https://user-images.githubusercontent.com/56650282/80092411-0c218000-8563-11ea-9e52-ff2403311555.png)
-<p align="center">
-Cpr
-</p>
+
