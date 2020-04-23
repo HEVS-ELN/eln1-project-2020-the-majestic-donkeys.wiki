@@ -6,10 +6,12 @@ We got these curves:
 <p align="center">
 ### Rpr
 </p>
+
 ![loglogRpr](https://user-images.githubusercontent.com/56650282/80092002-51917d80-8562-11ea-920a-3e08b7e24b46.png)
 
 <p align="center">
 ### Cpr
 </p>
+
 ![loglogCpr](https://user-images.githubusercontent.com/56650282/80092411-0c218000-8563-11ea-9e52-ff2403311555.png)
 
