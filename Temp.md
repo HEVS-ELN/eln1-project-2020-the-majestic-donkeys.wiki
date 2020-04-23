@@ -7,11 +7,11 @@ We got these curves:
 <strong>Rpr</strong>
 </p>
 
-![loglogRpr](https://user-images.githubusercontent.com/56650282/80092002-51917d80-8562-11ea-920a-3e08b7e24b46.png)
+![loglogRpr](https://user-images.githubusercontent.com/56650282/80098118-a4703280-856c-11ea-817e-7c6837559c9c.png)
 
 <p align="center">
 <strong>Cpr</strong>
 </p>
 
-![loglogCpr](https://user-images.githubusercontent.com/56650282/80092411-0c218000-8563-11ea-9e52-ff2403311555.png)
+![loglogCpr](https://user-images.githubusercontent.com/56650282/80098034-8276b000-856c-11ea-801d-8549da9c4481.png)
 
