@@ -41,6 +41,7 @@ We got these curves:
 
 ![loglogCpr](https://user-images.githubusercontent.com/56650282/80098034-8276b000-856c-11ea-801d-8549da9c4481.png)
 
+We can see that the green Cpr curve 
 
 ## Rscope and Cscope adjustment
 
