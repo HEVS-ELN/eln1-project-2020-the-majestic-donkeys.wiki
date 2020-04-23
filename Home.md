@@ -16,3 +16,4 @@ The goal of this project is to experiment a humidity measurement in a flower pot
 * [Markdown help](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * [LaTeX help](http://tug.ctan.org/info/undergradmath/undergradmath.pdf)
 * [Add an LaTeX formula in Markdown](LaTeX-math-in-github-wikis)
+![AURÉLIEN - WIN_20140501_182135](https://user-images.githubusercontent.com/50163923/80072589-bf2fb080-8546-11ea-95e3-4ee7786fb2f5.JPG)
