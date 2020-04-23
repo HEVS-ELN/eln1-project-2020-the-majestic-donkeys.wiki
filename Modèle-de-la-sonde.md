@@ -62,6 +62,8 @@ We put these calculs in the previous Matlab file and made graphs to compare the 
 
 ![CprAndCprtot](https://user-images.githubusercontent.com/56650282/80106895-ba84ef80-857a-11ea-81c7-f11156cbb21e.png)
 
+There are some little differences between 
+
 ## LTSpice simulation
 
 ## Measure Result
