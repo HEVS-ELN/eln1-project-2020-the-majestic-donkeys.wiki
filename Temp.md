@@ -1,17 +1,9 @@
 # TEMP
-## Plot Rpr and Cpr
-We have plot the values of Rpr and Cpr in a [Matlab file](https://github.com/HEVS-ELN/eln1-project-2020-the-majestic-donkeys/blob/master/MATLAB/PlotRprAndCpr.m) with the two expressions we found previously.
-We got these curves:
+## Measure
+In relation to the tests made on LTSpice we have made a first request for measures with R1 = 1kΩ and f = 2kHz
 
-<p align="center">
-<strong>Rpr</strong>
-</p>
+![PlotMesures1](https://user-images.githubusercontent.com/56650282/80591023-3ec4f000-8a1d-11ea-833a-0181171d04fd.png)
 
-![loglogRpr](https://user-images.githubusercontent.com/56650282/80098118-a4703280-856c-11ea-817e-7c6837559c9c.png)
+We can see that the two curves with the biggest magnitude are very close then we decided to make another measure request.
 
-<p align="center">
-<strong>Cpr</strong>
-</p>
-
-![loglogCpr](https://user-images.githubusercontent.com/56650282/80098034-8276b000-856c-11ea-801d-8549da9c4481.png)
 
