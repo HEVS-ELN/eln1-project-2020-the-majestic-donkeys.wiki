@@ -65,6 +65,26 @@ We put these calculs in the previous Matlab file and made graphs to compare the 
 There are some little differences between the actual values and the simplified values, but they are insignificant.
 
 ## LTSpice simulation
+For the simulation, we simulate the model with a square signal of -0.2V to 0.2V. We copy the model 5 times to view all cases.
+
+![eln_1](https://user-images.githubusercontent.com/50163923/80591091-5dc38200-8a1d-11ea-88ef-5d631e89ae5c.PNG)
+
+With matlab we can extract the values of all the resistors and capacitors (in relation to the entry frequence and the R1 value). Like this :
+
+```
+.params freq=5.011872e+03 R1=1.000000e+03 Rpr0=4.589478e+04 Rpr1=1.592863e+03  Rpr2=7.065933e+02  Rpr3=4.238603e+02  Rpr4=5.656294e+01  Cpr0=7.259148e-10  Cpr1=1.223036e-08 Cpr2=1.714436e-08  Cpr3=3.991084e-08 Cpr4=1.749944e-07
+```
+
+### Simulation with freq = 2kHz and R1 = 1kOhms :
+
+![eln_3](https://user-images.githubusercontent.com/50163923/80592101-2b1a8900-8a1f-11ea-97e8-070ff5a9807d.PNG)
+
+In this case, the simulation was very good. But we measure this case in the real life and this failed (see the next part). So we test another case.
+### Simulation with freq = 5kHz and R1 = 1kOhms :
+
+![eln_2](https://user-images.githubusercontent.com/50163923/80591087-5bf9be80-8a1d-11ea-868f-1a57ff921f5c.PNG)
+
+In this case, the simulation was very good too. 
 
 ## Measure Result
 
