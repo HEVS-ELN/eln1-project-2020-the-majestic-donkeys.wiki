@@ -30,16 +30,16 @@ We have plot the values of Rpr and Cpr in a [Matlab file](https://github.com/HEV
 We got these curves:
 
 <p align="center">
-<strong>Rpr</strong>
+<strong>Rprtot</strong>
 </p>
 
-![loglogRpr](https://user-images.githubusercontent.com/56650282/80098118-a4703280-856c-11ea-817e-7c6837559c9c.png)
+![RprtotFinale](https://user-images.githubusercontent.com/56650282/80685555-ad5e8800-8ac7-11ea-9fa1-3438bc657411.png)
 
 <p align="center">
-<strong>Cpr</strong>
+<strong>Cprtot</strong>
 </p>
 
-![loglogCpr](https://user-images.githubusercontent.com/56650282/80098034-8276b000-856c-11ea-801d-8549da9c4481.png)
+![CprtotFinale](https://user-images.githubusercontent.com/56650282/80685539-a768a700-8ac7-11ea-82b2-db8ad6c9528d.png)
 
 We can see that the green Cpr curve is noisy above 10kHz. Then we'll use a smaller frequency:
 
@@ -62,7 +62,19 @@ We put these calculs in the previous Matlab file and made graphs to compare the 
 
 ![CprAndCprtot](https://user-images.githubusercontent.com/56650282/80106895-ba84ef80-857a-11ea-81c7-f11156cbb21e.png)
 
-There are some little differences between the actual values and the simplified values, but they are insignificant.
+There are some little differences between the actual values and the simplified values, then we'll use the actual values:
+
+<p align="center">
+<strong>Rpr</strong>
+</p>
+
+![loglogRpr](https://user-images.githubusercontent.com/56650282/80098118-a4703280-856c-11ea-817e-7c6837559c9c.png)
+
+<p align="center">
+<strong>Cpr</strong>
+</p>
+
+![loglogCpr](https://user-images.githubusercontent.com/56650282/80098034-8276b000-856c-11ea-801d-8549da9c4481.png)
 
 ## LTSpice simulation
 For the simulation, we simulate the model with a square signal of -0.2V to 0.2V. We copy the model 5 times to view all cases.
