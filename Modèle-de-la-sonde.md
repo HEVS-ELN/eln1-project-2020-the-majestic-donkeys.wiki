@@ -30,13 +30,13 @@ We have plot the values of Rpr and Cpr in a [Matlab file](https://github.com/HEV
 We got these curves:
 
 <p align="center">
-<strong>Rprtot</strong>
+<strong>Rpr</strong>
 </p>
 
 ![RprtotFinale](https://user-images.githubusercontent.com/56650282/80685555-ad5e8800-8ac7-11ea-9fa1-3438bc657411.png)
 
 <p align="center">
-<strong>Cprtot</strong>
+<strong>Cpr</strong>
 </p>
 
 ![CprtotFinale](https://user-images.githubusercontent.com/56650282/80685539-a768a700-8ac7-11ea-82b2-db8ad6c9528d.png)
