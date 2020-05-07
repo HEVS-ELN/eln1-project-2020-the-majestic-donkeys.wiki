@@ -10,5 +10,5 @@ ISL21080CIH315Z-TK
 For the project we need a tension -1.5V to +1.5V but we have a battery 0V to 3V, so we must use  voltage reference.
 ![voltageRef](https://user-images.githubusercontent.com/56650282/81292881-af4abd00-906c-11ea-8cf0-82322bd95742.png)
 In this diagramm the bloc "MAGIC" is our voltge reference. It will generate a 1.5V voltage that we'll use as an analog ground. then the input will be 1.5V and the ground will be -1.5V.
-In our case we use a ISL21080CIH315Z-TK
+  In our case we use a ISL21080CIH315Z-TK
 
