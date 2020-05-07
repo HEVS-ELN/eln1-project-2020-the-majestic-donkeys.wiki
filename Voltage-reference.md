@@ -7,5 +7,5 @@ In this diagramm the bloc "MAGIC" is our voltage reference. It will generate a 1
 As current flows in and out of the component we need sinking and sourcing current.
 
 In our case we use an [ISL21080CIH315Z-TK](https://www.mouser.ch/ProductDetail/Renesas-Intersil/ISL21080CIH315Z-TK?qs=sGAEpiMZZMuBck1X%252B7j9fFwPbcia6Fx8y2%252BaTW9SK8Y=) as voltage reference.This component generate  It consumes between 0.31 and 1.5 μA. It has between 0 and 7mA sourcing current and between 0 and -7mA sinking current wich is enough for our circuit.
-![SinkSourc](https://user-images.githubusercontent.com/56650282/81302444-acef5f80-907a-11ea-9b6c-e32fa3c653c8.PNG)
+![SinkSourc](https://user-images.githubusercontent.com/56650282/81302682-f475eb80-907a-11ea-866d-c2fb081152d8.PNG)
 
