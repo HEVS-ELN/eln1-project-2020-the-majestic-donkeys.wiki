@@ -1,7 +1,7 @@
 # Voltage reference
-https://www.mouser.ch/ProductDetail/Renesas-Intersil/ISL21010CFH315Z-TK?qs=sGAEpiMZZMvAX9OfPh%252B2NR%252BT03PxkFrc8tJp3C7rKtk%3D
+https://www.mouser.ch/ProductDetail/Renesas-Intersil/ISL21080CIH315Z-TK?qs=sGAEpiMZZMuBck1X%252B7j9fFwPbcia6Fx8y2%252BaTW9SK8Y=
 
 //TODO
 Mettre en évidence le tableau pour montrer que le composant est bien pour notre cas (courant,...)
 
-ISL21010CFH315Z-TK
+ISL21080CIH315Z-TK
