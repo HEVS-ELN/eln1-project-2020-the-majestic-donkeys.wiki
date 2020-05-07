@@ -11,7 +11,9 @@ For the capacitor the value of 47nF work well in the simulation. For the voltage
 <!-- R_1 = R_2(\frac{Vin}{2*ampFinale}-1) = 65k\Omega  -->
 ![alt text](http://chart.apis.google.com/chart?cht=tx&chl=R_1%20%3D%20R_2(%5Cfrac%7BVin%7D%7B2*ampFinale%7D-1)%20%3D%2065k%5COmega)
 
-For the op amplifier we use the [MAX9911](https://www.mouser.ch/ProductDetail/Maxim-Integrated/MAX9911EXT%2bT?qs=sGAEpiMZZMtCHixnSjNA6JBSnh8Ewq94ye7DLsDfXnI%3D). It has a shutdown pin. it allows to use only 1nA per channel when the channel is shut. And when
+For the op amplifier we use the [MAX9911](https://www.mouser.ch/ProductDetail/Maxim-Integrated/MAX9911EXT%2bT?qs=sGAEpiMZZMtCHixnSjNA6JBSnh8Ewq94ye7DLsDfXnI%3D). It has a shutdown pin. it allows to use only 1nA per channel when the channel is shut. And the consumption when the chip is enabled is max 4uA. The slew rate is 0.1V/us is a little bit low but for our application it fits well.
+
+
 
 
 
