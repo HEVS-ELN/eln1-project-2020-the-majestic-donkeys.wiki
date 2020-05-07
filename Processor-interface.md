@@ -19,5 +19,10 @@ For the processor input, we must have a voltage of 0.6V to -0.6V max. So we ampl
 
 ![](https://i.imgur.com/vqt9zVv.png)
 
+The op amplifier is the [MAX9913](https://www.mouser.ch/ProductDetail/?qs=1eQvB6Dk1vj8CWNHxPLUkw%3D%3D) (like the MAX9911 but with 2 channels)
 
+So for a gain of 3, we have to set R11 = 10k and R12 :
+
+<!-- R_12 = R_11(gain-1) = 20k\Omega  -->
+![alt text](http://chart.apis.google.com/chart?cht=tx&chl=R_{12}%20%3D%20R_{11}(gain-1)%20%3D%2020k%5COmega)
 
