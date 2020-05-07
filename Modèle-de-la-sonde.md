@@ -110,5 +110,8 @@ Then we made a third and last test with the values <strong>R1 = 1kΩ and f = 5kH
 ![Test3](https://user-images.githubusercontent.com/56650282/81262547-56643000-903e-11ea-8954-71cd2c55ff69.png)
 We can see that those measures are good and we can use those values for R1 and f.
 
+In the Datasheet of the uC we find that the AD converter work at a maximum frequency of 200000 samples per second. The conversions are done on 2 channels then our maximum frequency is 100000 samples per second. With the 5kHz frequency we can choose 50000 samples per second to make 10 measures on the signal during one period.
+
+
 
 
