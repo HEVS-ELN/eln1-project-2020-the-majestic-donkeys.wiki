@@ -13,7 +13,11 @@ For the capacitor the value of 47nF work well in the simulation. For the voltage
 
 For the op amplifier we use the [MAX9911](https://www.mouser.ch/ProductDetail/Maxim-Integrated/MAX9911EXT%2bT?qs=sGAEpiMZZMtCHixnSjNA6JBSnh8Ewq94ye7DLsDfXnI%3D). It has a shutdown pin. it allows to use only 1nA per channel when the channel is shut. And the consumption when the chip is enabled is max 4uA. The slew rate is 0.1V/us is a little bit low but for our application it fits well.
 
+## Amplifier
 
+For the processor input, we must have a voltage of 0.6V to -0.6V max. So we amplify the signal by a factor of 3 (0.2V to 0.6V).
+
+![](https://i.imgur.com/vqt9zVv.png)
 
 
 
