@@ -30,3 +30,16 @@ So for a gain of 3, we have to set R11 = 10k and R12 :
 So we have a +- 0.2V voltage which feeds the probe as well as 2 amplifiers to have a signal of +-0.6V max at the output (differential analog input of the processor).
 
 ![alt text](https://i.imgur.com/8d1iDmb.png)
+
+
+### C = 47nF
+![alt text](https://i.imgur.com/3SiloKV.png)
+![alt text](https://i.imgur.com/d17FRvj.png)
+
+In this case, the 47nF capacitor provides an accurate square-wave signal. But the time to stabilize the signal is at least 15ms. This increases the power consumption of the circuit.
+
+### C = 10nF
+![alt text](https://i.imgur.com/ZY0IleJ.png)
+![alt text](https://i.imgur.com/pAIh4mN.png)
+
+In this case, the 10nF capacitor provides an lower accurate square-wave signal. But the time to stabilize the signal lower (4ms). This decrease the power consumption of the circuit.
