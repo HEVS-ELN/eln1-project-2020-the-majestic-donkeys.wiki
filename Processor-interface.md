@@ -26,3 +26,7 @@ So for a gain of 3, we have to set R11 = 10k and R12 :
 <!-- R_12 = R_11(gain-1) = 20k\Omega  -->
 ![alt text](http://chart.apis.google.com/chart?cht=tx&chl=R_{12}%20%3D%20R_{11}(gain-1)%20%3D%2020k%5COmega)
 
+## Final schema
+So we have a +- 0.2V voltage which feeds the probe as well as 2 amplifiers to have a signal of +-0.6V max at the output (differential analog input of the processor).
+
+![alt text](https://i.imgur.com/8d1iDmb.png)
