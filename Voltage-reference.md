@@ -10,4 +10,6 @@ In our case we use an [ISL21080CIH315Z-TK](https://www.mouser.ch/ProductDetail/R
 ![SinkSourc](https://user-images.githubusercontent.com/56650282/81302682-f475eb80-907a-11ea-866d-c2fb081152d8.PNG)
 ## Application
 In the [datasheet] we can find different types of application for the component. The following application is the closest to our circuit : 
+
+
 ![TypicallApplication](https://user-images.githubusercontent.com/56650282/81474203-1a7ac780-9204-11ea-83b1-b63aada40050.PNG)
