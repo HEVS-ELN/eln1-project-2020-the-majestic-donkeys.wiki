@@ -12,6 +12,8 @@ In our case we use an [ISL21080CIH315Z-TK](https://www.mouser.ch/ProductDetail/R
 In the [datasheet] we can find different types of application for the component. The following application is the closest to our circuit : 
 
 <p align="center">
+
 ![TypicallApplication](https://user-images.githubusercontent.com/56650282/81474203-1a7ac780-9204-11ea-83b1-b63aada40050.PNG)
+
 </p>
 
