@@ -1,1 +1,3 @@
-##Operational Strategy
+## Strategy
+We decided to make two background communication periods  of 30 minutes every days. For each background communication period we'll use an advertising interval of 2 seconds. For the rest of the time it will be 9,7 seconds so that the user can connect freely with the application. 
+The two communication periods will be choose by the user with the application. The user will be obliged to log in once on the application and he will be able to choose at what time he wants to program them.
