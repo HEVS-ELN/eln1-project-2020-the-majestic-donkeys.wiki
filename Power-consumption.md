@@ -10,7 +10,11 @@ page 46
 ![](https://i.imgur.com/599UzHj.png)
 page 48
 
-![](https://i.imgur.com/32gfwY5.png)
+![cons](https://user-images.githubusercontent.com/56650282/81905748-727b4a80-95c5-11ea-8cca-6cb441d8eb3f.PNG)
+
+![cons1](https://user-images.githubusercontent.com/56650282/81906888-4365d880-95c7-11ea-80bd-5bd105346664.PNG)
+
+![cons3](https://user-images.githubusercontent.com/56650282/81906891-43fe6f00-95c7-11ea-968a-a2cede3534ac.PNG)
 
 ![](https://i.imgur.com/PwXqK4Y.png)
 page 48
