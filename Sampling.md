@@ -9,7 +9,7 @@ With input voltage v1 and output voltage v2 (v1 and v2 have a factor 3 due to th
 |---|---|
 |1|         0 < v2 < 0.15 * v1|
 |2| 0.15 * v1 < v2 < 0.4 * v1|
-|H3|  0.4 * v1 < v2 < 0.65 * v1|
+|3|  0.4 * v1 < v2 < 0.65 * v1|
 |4| 0.65 * v1 < v2 < 0.8 * v1|
 |5|  0.8 * v1 < v2 < v1|
 
