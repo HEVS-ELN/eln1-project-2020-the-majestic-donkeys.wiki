@@ -8,11 +8,11 @@ With input voltage v1 and output voltage v2 (v1 and v2 have a factor 3 due to th
 
 Humidity 1:         0 < v2 < 0.15 * v1
 
-Humidity 1: 0.15 * v1 < v2 < 0.4 * v1
+Humidity 2: 0.15 * v1 < v2 < 0.4 * v1
 
-Humidity 1:  0.4 * v1 < v2 < 0.65 * v1
+Humidity 3:  0.4 * v1 < v2 < 0.65 * v1
 
-Humidity 1: 0.65 * v1 < v2 < 0.8 * v1
+Humidity 4: 0.65 * v1 < v2 < 0.8 * v1
 
-Humidity 1:  0.8 * v1 < v2 < v1
+Humidity 5:  0.8 * v1 < v2 < v1
 
