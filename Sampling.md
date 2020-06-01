@@ -3,7 +3,7 @@ In the Datasheet of the uC we find that the AD converter work at a maximum frequ
 ![Test3_2](https://user-images.githubusercontent.com/56650282/81262550-57955d00-903e-11ea-8e71-c59d423f3c26.png)
 
 
-With input voltage v1 and output voltage v2 we have :
+With input voltage v1 and output voltage v2 (v1 and v2 have a factor 3 due to the amplis op)
 
 
 Humidity 1:         0 < v2 < 0.15 * v1
