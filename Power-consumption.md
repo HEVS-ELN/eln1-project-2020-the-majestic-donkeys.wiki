@@ -14,15 +14,9 @@ Bluetooth and sleep (Advertising interval = 600ms)
 
 ![cons3](https://user-images.githubusercontent.com/56650282/81906891-43fe6f00-95c7-11ea-968a-a2cede3534ac.PNG)
 
-Timer
-
 ![](https://i.imgur.com/PwXqK4Y.png)
 
-Sleep
-
 ![](https://i.imgur.com/ucdMVc5.png)
-
-ADC measure
 
 ![](https://i.imgur.com/599UzHj.png)
 
