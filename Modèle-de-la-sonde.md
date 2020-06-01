@@ -110,5 +110,7 @@ Then we made a third and last test with the values <strong>R1 = 1kΩ and f = 5kH
 ![Test3](https://user-images.githubusercontent.com/56650282/81262547-56643000-903e-11ea-8954-71cd2c55ff69.png)
 We can see that those measures are good and we can use those values for R1 and f.
 
+So we're going to generate a 5kHz square wave signal using a timer.
+
 
 
