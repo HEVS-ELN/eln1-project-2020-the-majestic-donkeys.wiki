@@ -3,8 +3,12 @@ In the Datasheet of the uC we find that the AD converter work at a maximum frequ
 ![Test3_2](https://user-images.githubusercontent.com/56650282/81262550-57955d00-903e-11ea-8e71-c59d423f3c26.png)
 
 0 < v2 < 0.15 * v1
+
 0.15 * v1 < v2 < 0.4 * v1
+
 0.4 * v1 < v2 < 0.65 * v1
+
 0.65 * v1 < v2 < 0.8 * v1
+
 0.8 * v1 < v2 < v1
 
