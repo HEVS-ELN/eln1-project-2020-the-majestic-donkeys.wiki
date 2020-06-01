@@ -1,5 +1,5 @@
 ## Operational strategy
-We decided to make two background communication periods  of 30 minutes every days. For each background communication period we'll use an advertising interval of 2 seconds. For the rest of the time it will be 9,7 seconds so that the user can connect freely with the application. With those 9,7 seconds the user will need to wait a bit next to the prob for the connection but with this we don't need to add a button on the probe for the free connection.
+We decided to make two background communication periods  of 30 minutes every days. For each background communication period we'll use an advertising interval of 2 seconds. For the rest of the time it will be 9,7 seconds so that the user can connect freely with the application. With those 9,7 seconds the user will need to wait a bit next to the probe for the connection but with this we don't need to add a button on the probe for the free connection.
 The two communication periods will be choose by the user with the application. The user will be obliged to log in once on the application and he will be able to choose at what time he wants to program them.
 Measurements will be taken every 5 minutes throughout the day so that the user can have an up-to-date value if he connect manually on the application.
 
