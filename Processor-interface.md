@@ -43,3 +43,5 @@ In this case, the 47nF capacitor provides an accurate square-wave signal. But th
 ![alt text](https://i.imgur.com/pAIh4mN.png)
 
 In this case, the 10nF capacitor provides an lower accurate square-wave signal. But the time to stabilize the signal lower (4ms). This decrease the power consumption of the circuit.
+
+In our case we'll use the 10nF capacitor.
