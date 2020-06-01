@@ -12,7 +12,7 @@ The goal of this project is to experiment a humidity measurement in a flower pot
 ## Avancement
 * [Modèle de la sonde](Modèle-de-la-sonde)
 * [Voltage reference](Voltage-reference)
-* [Power Consuption](Power-consuption)
+* [Power consuption](Power-consumption)
 * [Processor interface](Processor-interface)
 * [Altium](Altium)
 
