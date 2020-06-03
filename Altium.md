@@ -19,5 +19,6 @@ The battery on the back is held by a 120591-1 TE Connectivity TH battery holder.
 ## PCB top layout
 ![](https://i.imgur.com/qDER4TX.png)
 ## 3D preview
-![](https://i.imgur.com/RWDcXP6.png)
 ![](https://i.imgur.com/ddZPqdC.png)
+![](https://i.imgur.com/RWDcXP6.png)
+
