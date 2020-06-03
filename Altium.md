@@ -10,5 +10,12 @@ We add a programming connector for the nRF52810. And some decoupling capacitors 
 ![](https://i.imgur.com/7F05y4G.png)
 
 # PCB
+For the PCB, we routed a four layer (2 internal plane, nothing & VCC) of 30mm diameter. But only 3 layer are used because we don't we have a ground plane at the the top layer.
 
-![](https://i.imgur.com/7F05y4G.png)
+The prog connector is a simple 5 pins header and the probe connector is a simple 2 pins header. Both are non-mounted. The probe cable are solder directly to the holes. And the prog connectore is used only for the initial programming.
+
+The battery on the back is held by a 120591-1 TE Connectivity TH battery holder. The antenna is made of copper (50Ohm).
+
+![](https://i.imgur.com/qDER4TX.png)
+![](https://i.imgur.com/RWDcXP6.png)
+![](https://i.imgur.com/ddZPqdC.png)
