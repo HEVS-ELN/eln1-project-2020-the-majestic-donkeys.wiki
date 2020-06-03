@@ -106,7 +106,7 @@ In relation to the tests made on LTSpice we have made a first request for measur
 We can see that the three curves with the biggest magnitude are very close. Then we decided to make another measure request for the values <strong>R1 = 1kΩ and f = 5kHz</strong>.
 ![test2](https://user-images.githubusercontent.com/56650282/81171722-2d3f9300-8f9d-11ea-8cbb-6a413b73aab0.png)
 with those measures we have the same problem that we had at the first request. As a result, we discovered that the problem was due to a miscalculation for Rpr values. For each of the resistor calculations we used the new value of R1 and not the one used for the basic calculations. 
-Then we made a third and last test with the values <strong>R1 = 1kΩ and f = 5kHz</strong>.
+Then we made a third and last test with the values <strong>R1 = 5kΩ and f = 5kHz</strong>.
 ![Test3](https://user-images.githubusercontent.com/56650282/81262547-56643000-903e-11ea-8954-71cd2c55ff69.png)
 We can see that those measures are good and we can use those values for R1 and f.
 
