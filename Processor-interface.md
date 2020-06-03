@@ -1,7 +1,7 @@
 # Processor interface
 
 ## Square signal generator
-We use the output of the microprocessor to generate a square wave signal from Vdd to Vcc. Then we are going to modify it to have a square signal of 0.2V of amplitude without offset with the ground. Because we need to avoid an offset that could damage the probe. The input voltage must be adapted so that it does not exceed 250mV in order to avoid water eletrolysis which would affect the measured values.
+We use the output of the microprocessor to generate a square wave signal from Vss to Vcc. Then we are going to modify it to have a square signal of 0.2V of amplitude without offset with the ground. Because we need to avoid an offset that could damage the probe. The input voltage must be adapted so that it does not exceed 250mV in order to avoid water eletrolysis which would affect the measured values.
 
 For this we use a voltage divider and a capacitor to center the voltage to ground. A voltage follower must be used so as not to change the measurement of the probe.
 
