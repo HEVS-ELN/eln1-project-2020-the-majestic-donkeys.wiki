@@ -14,8 +14,10 @@ For the PCB, we routed a four layer (2 internal plane, nothing & VCC) of 30mm di
 
 The prog connector is a simple 5 pins header and the probe connector is a simple 2 pins header. Both are non-mounted. The probe cable are solder directly to the holes. And the prog connectore is used only for the initial programming.
 
-The battery on the back is held by a 120591-1 TE Connectivity TH battery holder. The antenna is made of copper (50Ohm).
+The battery on the back is held by a 120591-1 TE Connectivity TH battery holder. The antenna is made of copper (50 Ohm).
 
+## PCB top layout
 ![](https://i.imgur.com/qDER4TX.png)
+## 3D preview
 ![](https://i.imgur.com/RWDcXP6.png)
 ![](https://i.imgur.com/ddZPqdC.png)
