@@ -21,4 +21,5 @@ The battery on the back is held by a 120591-1 TE Connectivity TH battery holder.
 ## 3D preview
 ![](https://i.imgur.com/ddZPqdC.png)
 ![](https://i.imgur.com/JgkyIlr.png)
-
+### Sketch of the case
+![e3028723-37b2-455d-9ea4-f04f9213e1da](https://user-images.githubusercontent.com/56650282/83669120-528de400-a5d1-11ea-8f0c-147bb551b030.jpg)
