@@ -11,3 +11,4 @@ We add a programming connector for the nRF52810. And some decoupling capacitors 
 
 # PCB
 
+![](https://i.imgur.com/7F05y4G.png)
