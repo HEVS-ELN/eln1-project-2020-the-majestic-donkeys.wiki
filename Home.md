@@ -10,7 +10,7 @@ The goal of this project is to experiment a humidity measurement in a flower pot
 ![](https://user-images.githubusercontent.com/50163923/77539333-7af6b500-6ea1-11ea-8157-7a33b84daf91.PNG)
 
 ## Avancement
-* [Modèle de la sonde](Modèle-de-la-sonde)
+* [Probe Model](Probe-Model)
 * [Voltage reference](Voltage-reference)
 * [Sampling](Sampling)
 * [Power consuption](Power-consumption)
