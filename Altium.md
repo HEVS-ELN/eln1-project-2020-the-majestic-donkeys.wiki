@@ -17,8 +17,8 @@ The prog connector is a simple 5 pins header and the probe connector is a simple
 The battery on the back is held by a 120591-1 TE Connectivity TH battery holder. The antenna is made of copper (50 Ohm).
 
 ## PCB top layout
-![](https://i.imgur.com/qDER4TX.png)
+![](https://i.imgur.com/AMp3Z7P.png)
 ## 3D preview
 ![](https://i.imgur.com/ddZPqdC.png)
-![](https://i.imgur.com/RWDcXP6.png)
+![](https://i.imgur.com/JgkyIlr.png)
 
